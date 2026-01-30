@@ -1,0 +1,12 @@
+# Editor / OS junk
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# OneDrive temp files
+*.tmp
+*.lnk
