@@ -9,4 +9,5 @@ A Minecraft datapack that determines if players are AFK, and if no active player
   - all players are AFK
   - or nobody is online
 - Resumes time when an active player returns
-- Vanilla + Fabric compatibility (probably forge too but that's untested)
+- Minecraft 1.21.1 (pack format 48); vanilla, Fabric and NeoForge
+- Other mods can read the `afk` player tag (Terra Continental slows its pregen while any player is not tagged)

@@ -1,6 +1,6 @@
 {
 	"pack": {
-		"pack_format": 15,
+		"pack_format": 48,
 		"description": "Stops doDaylightCycle gamerule when no active players are online"
 	}
 }

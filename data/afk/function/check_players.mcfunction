@@ -8,8 +8,9 @@ scoreboard players set .want afk.want 0
 execute as @a run execute store result score @s afk.cyaw run data get entity @s Rotation[0] 100
 execute as @a run execute store result score @s afk.cpitch run data get entity @s Rotation[1] 100
 
-# Step 4) If rotation changed since last sample, mark player as active
-execute as @a unless score @s afk.cyaw = @s afk.yaw unless score @s afk.cpitch = @s afk.pitch run function afk:mark_active
+# Step 4) If rotation changed since last sample (either axis), mark player as active
+execute as @a unless score @s afk.cyaw = @s afk.yaw run function afk:mark_active
+execute as @a unless score @s afk.cpitch = @s afk.pitch run function afk:mark_active
 
 # Step 5) If still not marked active this second, increment AFK timer
 execute as @a if score @s afk.cyaw = @s afk.yaw if score @s afk.cpitch = @s afk.pitch run scoreboard players add @s afk.timer 20
